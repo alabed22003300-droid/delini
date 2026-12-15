@@ -1,0 +1,20 @@
+{
+  "name": "دليني",
+  "short_name": "دليني",
+  "description": "دليل الأماكن والخدمات العربية",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF5F5",
+  "theme_color": "#A91122",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
